@@ -1,2 +1,2 @@
-# Allan-Katanga-Portifolio
+# allan-katanga
 Portifolio
